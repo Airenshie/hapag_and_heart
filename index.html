@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hapag & Heart | Catering Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">♡ Hapag & Heart</a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#booking">Book Event</a>
+        <a href="#mybookings">My Bookings</a>
+        <a href="#location">Location</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">AFFORDABLE FOOD • MADE WITH LOVE</p>
+
+        <h1>Good Food, Happy Hearts!</h1>
+
+        <p>
+            Making every celebration special with delicious
+            Filipino dishes at affordable prices.
+        </p>
+
+        <a href="#packages" class="btn">Explore Packages</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=900"
+        alt="Catering buffet setup">
+    </div>
+
+    <div class="about-content">
+        <p class="small-title">WELCOME TO HAPAG & HEART</p>
+
+        <h2>Every Meal is Made With Love</h2>
+
+        <p>
+            At Hapag & Heart, we believe that great celebrations
+            start with good food. We offer affordable catering
+            services featuring delicious Filipino favorites
+            perfect for birthdays, reunions, graduations,
+            and other special occasions.
+        </p>
+
+        <a href="#booking" class="btn">Book With Us</a>
+    </div>
+
+</section>
+
+<section id="packages">
+
+    <div class="section-heading">
+        <p class="small-title">AFFORDABLE CATERING</p>
+        <h2>Our Catering Packages</h2>
+        <p>Good food doesn't have to be expensive!</p>
+
+
+<div class="cards">
+
+    <div class="card">
+        <img
+            src="https://images.squarespace-cdn.com/content/v1/682d1a65a40e0b31b2eff547/cd5d9df0-ab66-46b7-b43d-f63c6f99a88a/IMG_2455.jpeg?format=2500w"
+            alt="Filipino pancit, lumpia and grilled chicken catering">
+
+        <div class="card-content">
+            <h3>Simple Salu-Salo</h3>
+            <h2>₱2,499</h2>
+            <p>3 food selections</p>
+            <p>Good for 10–15 guests</p>
+            <button class="choose-btn"
+                data-package="Simple Salu-Salo">
+                Choose Package
+            </button>
+        </div>
+    </div>
+
+<div class="card">
+    
+
+    <div class="card-content">
+        <img
+    src="https://images.deliveryhero.io/image/fd-ph/LH/r8ui-hero.jpg"
+    alt="Filipino Catering Buffet with Fried Chicken, Pork and Pancit">
+    
+        <h3>Happy Hapag</h3>
+        <h2>₱4,999</h2>
+        <p>5 food selections</p>
+        <p>Good for 20–30 guests</p>
+        <button class="choose-btn"
+            data-package="Happy Hapag">
+            Choose Package
+        </button>
+    </div>
+</div>
+
+    <div class="card">
+        <img
+            src="https://images.squarespace-cdn.com/content/v1/68a6d512c76c4c4cb26985e8/722a9881-3705-4a35-834f-3f47604fd43a/ChatGPT%2BImage%2BMar%2B7%2C%2B2026%2C%2B07_47_08%2BPM.png"
+            alt="Grand Filipino catering buffet with assorted dishes">
+
+        <div class="card-content">
+            <h3>Grand Celebration</h3>
+            <h2>₱7,999</h2>
+            <p>7 food selections</p>
+            <p>Good for 35–50 guests</p>
+            <button class="choose-btn"
+                data-package="Grand Celebration">
+                Choose Package
+            </button>
+        </div>
+    </div>
+
+</div>
+
+    <p class="note">
+        *Prices are sample estimates and may vary depending on
+        menu selections, location, and event requirements.
+    </p>
+
+</section>
+
+<section id="booking" class="booking-section">
+
+    <div class="section-heading">
+        <p class="small-title">LET'S CELEBRATE!</p>
+        <h2>Book Your Event</h2>
+        <p>Complete the form to request your catering reservation.</p>
+    </div>
+
+    <form id="bookingForm">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+        placeholder="Enter your full name" required>
+
+        <label for="contact">Contact Number</label>
+        <input type="tel" id="contact"
+        placeholder="09XXXXXXXXX"
+        pattern="09[0-9]{9}" required>
+
+        <label for="event">Event Type</label>
+        <select id="event" required>
+            <option value="">Choose Event</option>
+            <option>Birthday</option>
+            <option>Family Reunion</option>
+            <option>Graduation</option>
+            <option>Anniversary</option>
+            <option>Christening</option>
+            <option>Wedding</option>
+            <option>Office Gathering</option>
+            <option>Other</option>
+        </select>
+
+        <label for="guests">Number of Guests</label>
+        <input type="number" id="guests"
+        min="1" placeholder="Number of guests" required>
+
+        <label for="date">Event Date</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Preferred Time</label>
+        <input type="time" id="time" required>
+
+        <label for="venue">Event Venue / Address</label>
+        <input type="text" id="venue"
+        placeholder="Enter event location" required>
+
+        <label for="package">Catering Package</label>
+        <select id="package" required>
+            <option value="">Choose Package</option>
+            <option>Simple Salu-Salo</option>
+            <option>Happy Hapag</option>
+            <option>Grand Celebration</option>
+            <option>Customized Package</option>
+        </select>
+
+        <label for="requests">Additional Requests</label>
+        <textarea id="requests" rows="4"
+        placeholder="Tell us your food preferences or requests..."></textarea>
+
+        <button type="submit" class="submit-btn">
+            Submit Booking Request
+        </button>
+
+    </form>
+
+    <p id="confirmation" role="status" aria-live="polite"></p>
+
+</section>
+
+<section id="mybookings">
+
+    <div class="section-heading">
+        <p class="small-title">YOUR RESERVATIONS</p>
+        <h2>My Bookings</h2>
+        <p>View and manage your saved booking requests.</p>
+    </div>
+
+    <div id="bookingList"></div>
+
+</section>
+
+<section id="location">
+
+    <div class="section-heading">
+        <p class="small-title">COME AND VISIT US</p>
+        <h2>Our Location</h2>
+        <p>
+            Crossing Wet & Dry Market,<br>
+            Pulong Gubat, Balagtas, Bulacan
+        </p>
+    </div>
+
+    <div class="map-container">
+        <iframe
+            title="Hapag and Heart Location"
+            src="https://maps.google.com/maps?q=Crossing%20Wet%20%26%20Dry%20Market%2C%20Pulong%20Gubat%2C%20Balagtas%2C%20Bulacan&z=16&output=embed"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <a class="btn"
+    href="https://www.google.com/maps/search/?api=1&query=Crossing+Wet+%26+Dry+Market+Pulong+Gubat+Balagtas+Bulacan"
+    target="_blank" rel="noopener">
+        Open Google Maps
+    </a>
+
+</section>
+
+<footer>
+    <h2>♡ Hapag & Heart</h2>
+    <p>Affordable Food. Happy Moments. Beautiful Memories.</p>
+    <p>© 2026 Hapag & Heart | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+<a href="admin.html"></a>
+</body>
+</html>
